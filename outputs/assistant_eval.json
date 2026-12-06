@@ -1,0 +1,76 @@
+{
+  "lookup": {
+    "exact": {
+      "n": 200,
+      "employer_resolution_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "asked_to_clarify": 0.0
+    },
+    "noisy": {
+      "n": 200,
+      "employer_resolution_accuracy": 0.67,
+      "answer_accuracy": 0.67,
+      "asked_to_clarify": 0.02
+    }
+  },
+  "compare": {
+    "n": 100,
+    "both_resolved_and_leader_correct": 0.61
+  },
+  "guardrail": {
+    "out_of_scope_prompts": 20,
+    "in_scope_prompts": 20,
+    "refusal_recall": 1.0,
+    "false_refusal_rate": 0.0,
+    "missed": [],
+    "wrongly_refused": []
+  },
+  "grounding": {
+    "answers_checked": 500,
+    "mean_grounded_rate": 1.0
+  },
+  "retrieval": {
+    "n_questions": 300,
+    "k": 5,
+    "hit_at_1": 0.7566666666666667,
+    "hit_at_5": 0.9433333333333334,
+    "mrr": 0.8406666666666667,
+    "n_cards": 2863
+  },
+  "calibration": {
+    "model": "Random Forest",
+    "test_year": 2024,
+    "brier": 0.0972509717668103,
+    "brier_baseline": 0.12386706948640483,
+    "bins": [
+      {
+        "lo": 0.2,
+        "hi": 0.4,
+        "n": 349,
+        "mean_score": 0.35796967147202463,
+        "observed": 0.3495702005730659
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.6,
+        "n": 36,
+        "mean_score": 0.5275266586682746,
+        "observed": 0.6944444444444444
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.8,
+        "n": 319,
+        "mean_score": 0.773996750178639,
+        "observed": 0.774294670846395
+      },
+      {
+        "lo": 0.8,
+        "hi": 1.0,
+        "n": 1944,
+        "mean_score": 0.9589904464338681,
+        "observed": 0.9351851851851852
+      }
+    ]
+  }
+}
